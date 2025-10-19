@@ -1,0 +1,14 @@
+export 'package:examenv2/screens/categorias/add_category_screen.dart';
+export 'package:examenv2/screens/categorias/edit_category_screen.dart';
+export 'package:examenv2/screens/categorias/list_category_screen.dart';
+export 'package:examenv2/screens/productos/add_product_screen.dart';
+export 'package:examenv2/screens/productos/edit_product_screen.dart';
+export 'package:examenv2/screens/productos/list_product_screen.dart';
+export 'package:examenv2/screens/proveedores/add_prov_screen.dart';
+export 'package:examenv2/screens/proveedores/edit_prov_screen.dart';
+export 'package:examenv2/screens/proveedores/list_prov_screen.dart';
+export 'package:examenv2/screens/register_screen.dart';
+export 'package:examenv2/screens/login_screen.dart';
+export 'package:examenv2/screens/error_screen.dart';
+export 'package:examenv2/screens/home_screen.dart';
+export 'package:examenv2/screens/loading_screen.dart';
